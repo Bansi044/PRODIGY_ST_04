@@ -1,0 +1,28 @@
+2026-05-08T05:07:09.803Z CLI info [main]    Server listening on port: 5400
+2026-05-08T05:07:09.853Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"os":"Windows","osVersion":"10","browserName":"Chrome","browserVersion":"120.0"},{"os":"OS X","osVersion":"Monterey","browserName":"Safari","browserVersion":"15.6"}],"browserstackLocal":false,"buildName":"PRODIGY-ST-04-Build","projectName":"PRODIGY_ST_04"}
+2026-05-08T05:07:09.874Z CLI info    Should start debug utility: undefined
+2026-05-08T05:07:09.875Z CLI info [testhub:module]   [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  Starting testhub from 12912:0
+2026-05-08T05:07:09.961Z CLI info   [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-08T05:07:09.964Z CLI info   [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-08T05:07:11.044Z CLI info [testhub:module]   [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  startBuild: response=mhv8pby0shx35zece2wjzsqczzeyipoaqqwfgbtw
+2026-05-08T05:07:11.047Z CLI info  [mhv8pby0shx35zece2wjzsqczzeyipoaqqwfgbtw]  [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-08T05:07:11.847Z CLI info  [mhv8pby0shx35zece2wjzsqczzeyipoaqqwfgbtw]  [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-08T05:07:11.847Z CLI info  [mhv8pby0shx35zece2wjzsqczzeyipoaqqwfgbtw]  [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-08T05:07:11.848Z CLI info  [mhv8pby0shx35zece2wjzsqczzeyipoaqqwfgbtw]  [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-05-08T05:10:22.438Z CLI info [main]  [mhv8pby0shx35zece2wjzsqczzeyipoaqqwfgbtw]  [8f45db36-1cb3-45db-b7d0-38212c0ddf4f]  Received graceful signal termination (SIGINT), performing cleanup
+2026-05-08T05:11:13.534Z CLI info [main]    Server listening on port: 5400
+2026-05-08T05:11:13.566Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","platforms":[{"os":"Windows","osVersion":"10","browserName":"Chrome","browserVersion":"120.0"},{"os":"OS X","osVersion":"Monterey","browserName":"Safari","browserVersion":"15.6"}],"browserstackLocal":false,"buildName":"PRODIGY-ST-04-Build","projectName":"PRODIGY_ST_04"}
+2026-05-08T05:11:13.576Z CLI info    Should start debug utility: undefined
+2026-05-08T05:11:13.578Z CLI info [testhub:module]   [96d2ad75-116e-44ee-a167-7420a0a4989a]  Starting testhub from 16328:0
+2026-05-08T05:11:13.641Z CLI info   [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-08T05:11:13.643Z CLI info   [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-08T05:11:14.674Z CLI info [testhub:module]   [96d2ad75-116e-44ee-a167-7420a0a4989a]  startBuild: response=zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei
+2026-05-08T05:11:14.677Z CLI info  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-08T05:11:15.792Z CLI info  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-05-08T05:11:15.793Z CLI info  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-05-08T05:11:15.794Z CLI info  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-08T05:11:39.533Z CLI info  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-08T05:11:39.539Z CLI info  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-08T05:11:41.070Z CLI info [testhub:module]  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  stopBuild: zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei request={"finished_at":"2026-05-08T05:11:39.533Z","finished_metadata":[],"custom_metadata":null} response={"data":""}
+2026-05-08T05:11:41.072Z CLI info  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-08T05:11:41.482Z CLI info [TEST REPORTING AND ANALYTICS:module]  [zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei]  [96d2ad75-116e-44ee-a167-7420a0a4989a]  Visit https://automation.browserstack.com/builds/zqvelo5kemfyodemx5wjdalzptxngd5vzykd6fei to view build report, insights, and many more debugging information all at one place!
